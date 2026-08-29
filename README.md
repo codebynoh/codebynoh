@@ -1,16 +1,25 @@
 ## Hi there 👋
 
-<!--
-**codebynoh/codebynoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**whoami:** Jungsoo Noh
 
-Here are some ideas to get you started:
+**Education:**
+M.S.E. Computer Science @ University of Pennsylvania, **Aug 2026 - May 2028**
+B.S. Cyber Intelligence and Security @ Embry-Riddle Aeronautical University — **3.97 GPA, Summa Cum Laude**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Certifications:**
+CompTIA Security+ · ISC2 Certified in Cybersecurity (CC) · FAA Private Pilot (ASEL) · FAA Remote Pilot (sUAS)
+
+**Hands-on Project Highlights:**
+
+* **Lead Undergraduate Researcher - ML/AI Privacy Policy Auditing** · Team of 3 · Aug 2025 – May 2026
+* **Automated Ground Vehicle Lead — IT/OT CTF** · Team of 5 · Aug 2025 – May 2026
+* **Tello Drone Vulnerability Assessment & Penetration Test** · Team of 3 · Jan 2026 – May 2026
+
+**Hobbies:**
+Soccer and flying
+
+**Favorite Airport:**
+KIGM — Kingman Airport
+
+**Connect With Me:**
+[LinkedIn](www.linkedin.com/in/jsnoh)
