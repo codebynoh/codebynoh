@@ -3,7 +3,7 @@
 **whoami:** Jungsoo Noh
 
 **Education:**
-M.S.E. Computer Science @ University of Pennsylvania, **Aug 2026 - May 2028**
+M.S.E. Computer Science @ University of Pennsylvania, **Aug 2026 - May 2028**<br>
 B.S. Cyber Intelligence and Security @ Embry-Riddle Aeronautical University — **3.97 GPA, Summa Cum Laude**
 
 **Certifications:**
